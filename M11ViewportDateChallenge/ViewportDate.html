@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<!-- add viewport meta tag here -->
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* set body to text-align center */
+    body {
+      text-align: center;
+    }
+    img {
+    /* add border-box, max-width and height and right padding */
+      box-sizing: border-box;
+      padding-right: 8px;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .content {
+      padding: 20px;
+      /* add border-box and width */
+      width: 100%;
+      box-sizing: border-box;
+    }
+    /* Add media queries here, for tablet and mobile media. To And reduce .content padding below 769px and below 413px, respectively.*/
+    @media (max-width: 769px){
+      .content{
+        padding: 10px;
+      }
+    }
+    @media (max-width:413px){
+      .content{
+        padding: 5px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  
+  <div class="content">
+    <h1>Responsive Page</h1>
+    <p>This page uses the viewport meta tag and relative widths to look good on all devices.</p>
+    <img src="https://www.w3schools.com/css/img_5terre.jpg" alt="Cinque Terre">
+  </div>
+  <!-- add <aside> and within aside tags have <h1>JavaScript Dates</h1>
+    <h1>Using new Date()</h1>
+    <h2>Date object with the current date and time:</h2>
+    and <p id="demo"></p> -->
+  <aside>
+    <h1>JavaScript Dates</h1>
+    <h1>Using new Date()</h1>
+    <h2>Date object with the current date and time:</h2>
+    <p id="asideID"></p>
+  </aside>
+   
+  <script>
+    /* next add the needed javascript. Add the needed, proper code to get, use the current new Date() command, add the next code line. The correct document.getElementById command */
+    const date = new Date();
+
+    document.getElementById("asideID").innerHTML = date;
+
+  </script>
+
+</body>
+</html>
