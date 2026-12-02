@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M12 In Class Sprite Challenge </title>
+    <style>
+        body {
+            background-image: url('background1.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+        }
+        /* Arranges the animation panels in a wrapping, spaced flexbox layout. */
+        .animation-areas{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            padding: 1rem;
+        }
+
+        /* Styles each panel that contains an animation and its heading. */
+        .animation-area {
+            flex: 1 1 250px;
+            min-width: 0;
+            min-height: 200px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 0.5rem;
+        }
+
+
+        /* Shows the number sprite sheet and plays its five-frame counting animation. */
+        .count-sprite {
+            width: 80px;
+            height: 80px;
+            background-image: url('count_80x5_sprite-animation.png');
+            animation: count 5s steps(5) infinite;
+        }
+
+        /* Shows the coin sprite sheet and plays its ten-frame spinning animation. */
+        .coin-sprite {
+            width: 44px;
+            height: 40px;
+            background-image: url('coin-44x10-animation-sprite-sheet.png');
+            animation: coin 1s steps(10) infinite;
+        }
+
+        /* Defines the count animation's final sprite-sheet position. */
+        @keyframes count {
+            /* Moves the background to the end of the number frames. */
+            to { background-position: -400px 0; }
+        }
+
+        /* Defines the coin animation's final sprite-sheet position. */
+        @keyframes coin {
+            /* Moves the background to the end of the coin frames. */
+            to { background-position: -440px 0; }
+        }
+
+        /* Applies these rules when the visitor prefers less motion. */
+        @media (prefers-reduced-motion: reduce) {
+            /* Stops both sprite animations while keeping their images visible. */
+            .count-sprite, .coin-sprite {
+                animation: none;
+            }
+        }
+
+        /* Next 2 lines of code. Add the closing style tag and then add the closing head tag */
+    </style>   
+</head> 
+
+
+<body>
+    <!-- Add main tag with class="animation-areas" -->
+    <main class="animation-areas">
+        <section class="animation-area">
+            <h2>Count Animation</h2>
+            <div class="count-sprite" role="img" aria-label="Animated numbers from one to five"></div>
+        </section>
+        <!-- Add 2nd section class="animation-area" with h2 Coin Animation. -->
+        <section class="animation-area">
+            <h2>Coin Animation</h2>
+            <!-- Add a div similar to the first section. Use class="coin-sprite" and aria-label="Animated spinning coin" -->
+            <div class="coin-sprite" role="img" aria-label="Animated spinning coin"></div>
+        </section>       
+    </main>
+</body>
+</html>
