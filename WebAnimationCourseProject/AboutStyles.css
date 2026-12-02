@@ -1,3 +1,17 @@
+.entranceAnimationLeft{
+    animation: entranceLeft ease-out 1.2s forwards;
+}
+@keyframes entranceLeft{
+    from{
+    transform: translateX(-35%) scale(.6);
+    opacity: 0;
+  }
+  to{
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
 .HeroSection{
     display: flex;
     align-items: center;

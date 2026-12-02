@@ -1,3 +1,55 @@
+#introOverlay{
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000000b3;
+}
+#introLogo{
+  width: 200px;
+  opacity: 0;
+}
+
+
+.entranceAnimationLeft,
+.entranceAnimationRight{
+    opacity: 0;
+    animation-play-state: paused;
+}
+
+.entranceAnimationLeft{
+    animation: entranceLeft ease-out 1.2s forwards paused;
+}
+.entranceAnimationRight{
+    animation: entranceRight ease-out 1.2s forwards paused;
+}
+
+body.introDone .entranceAnimationLeft,
+body.introDone .entranceAnimationRight{
+    animation-play-state: running;
+}
+
+@keyframes entranceLeft{
+    from{
+    transform: translateX(-35%) scale(.6);
+    opacity: 0;
+  }
+  to{
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes entranceRight{
+  from{
+    transform: scale(.75);
+    opacity: 0;
+  }
+  to{
+    opacity: 1;
+  }
+}
 
 .bannerSection{
     display: flex;

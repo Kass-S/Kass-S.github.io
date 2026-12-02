@@ -44,34 +44,6 @@ nav a:hover, .activePage{
     font-size: 16px;
 }
 
-.entranceAnimationLeft{
-    animation: entranceLeft ease-out 1.2s forwards;
-}
-@keyframes entranceLeft{
-    from{
-    transform: translateX(-35%) scale(.6);
-    opacity: 0;
-  }
-  to{
-    transform: translateX(0);
-    opacity: 1;
-  }
-}
-
-.entranceAnimationRight{
-    animation: entranceRight ease-out 1.2s forwards;
-}
-@keyframes entranceRight{
-  from{
-    transform: scale(.75);
-    opacity: 0;
-  }
-  to{
-    opacity: 1;
-  }
-}
-
-
 h1{
     font-size: 56px;
 }
