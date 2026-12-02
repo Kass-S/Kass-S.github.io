@@ -1,0 +1,40 @@
+.entranceAnimationLeft{
+    animation: entranceLeft ease-out 1.2s forwards;
+}
+@keyframes entranceLeft{
+    from{
+    transform: translateX(-35%) scale(.6);
+    opacity: 0;
+  }
+  to{
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.HeroSection{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #CC0000;
+    color: #fff;
+    height: 570px;
+    padding-left: 102px;
+    overflow: hidden;
+}
+.HeroSection h1, .HeroSection h2, .HeroSection p{
+    color: #fff;
+}
+
+#mediaHeroImg{
+    opacity: 80%;
+}
+
+#gallarySection{
+    margin: 60px 102px;
+}
+#gallarySection h2{
+    text-align: center;
+}
+
+/* 13 images maybe 13 dnt forget the first aid spray/check for unused imges */
