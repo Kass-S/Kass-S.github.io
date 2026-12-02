@@ -1,0 +1,71 @@
+.HeroSection{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #CC0000;
+    color: #fff;
+    height: 570px;
+    padding-left: 102px;
+    overflow: hidden;
+}
+.HeroSection h1, .HeroSection h2, .HeroSection p{
+    color: #fff;
+}
+
+#aboutUsHeroImg{
+    opacity: 80%;
+}
+
+.aboutBlurb{
+    width: 652px;
+    margin-top: 60px;
+    margin-left: 102px;
+}
+.aboutBlurb p:first-of-type{
+    margin-bottom: 56px;
+}
+
+.aboutGreySection{
+    background-color: #F5F5F5;
+    margin: 80px 0px;
+    padding: 32px 102px 0 102px;
+}
+.aboutGreySection h2{
+    margin-bottom: 25px;
+}
+.aboutGreySection p{
+    width: 720px;
+    padding-bottom: 30px;
+}
+
+.aboutWhiteSection{
+    width: 720px;
+    margin: 0 102px 58px 102px;
+}
+.aboutWhiteSection h2, .aboutWhiteSection p{
+    margin-bottom: 25px;
+}
+
+.aboutFigures{
+    margin-bottom: 40px;
+    display: flex;
+}
+.aboutFigcaptions{
+    margin-top: 10px;
+}
+#OswellESpencerPainting, #EdwardAshfordPainting, #JamesMarcusPainting{
+    transition: .3s;    
+}
+#OswellESpencerPainting:hover, #EdwardAshfordPainting:hover, #JamesMarcusPainting:hover{
+    transform: scale(1.15);
+}
+
+#aboutCreatorSection{
+    display: flex;         
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+}
+#aboutCreatorSection img{
+    opacity: 80%;
+}

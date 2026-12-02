@@ -1,11 +1,14 @@
 body{
+    font-family: 'Source Sans 3';
     margin: 0;
-    background-color: #CC0000;
+    font-size: 18px;
+    background-color: #fff;
 }
 
 
 nav a{
     color: #757575;
+    font-family: 'Jura';
     font-weight: 500;
     text-decoration: none;
 }
@@ -13,24 +16,24 @@ nav a:hover, .activePage{
     color: #CC0000;
 }
 
-.headerStlyes{
+.navbarStyles{
+    display: flex;         
+    justify-content: space-between;
+    align-items: flex-end;
     background-color: #fff;
     border-bottom: #757575 solid 1px;
     box-shadow: 0 4px 4px #75757526;
     height: 80px;
     margin: 0;
+    padding: 0px 70px;   
+    height: 80px;
 
     position: sticky;
     top: 0;
     z-index: 1000;
 }
-
-.navbarStyles{
-    display: flex;         
-    justify-content: space-between;
-    align-items: flex-end;
-    padding: 0px 70px;   
-    height: 80px;
+.navbarStyles img{                
+    display: block; 
 }
 .navbarStyles ul{
     display: flex;
@@ -39,6 +42,56 @@ nav a:hover, .activePage{
     margin: 0;
     padding-bottom: 20px;
     font-size: 16px;
+}
+
+.entranceAnimationLeft{
+    animation: entranceLeft ease-out 1.2s forwards;
+}
+@keyframes entranceLeft{
+    from{
+    transform: translateX(-35%) scale(.6);
+    opacity: 0;
+  }
+  to{
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.entranceAnimationRight{
+    animation: entranceRight ease-out 1.2s forwards;
+}
+@keyframes entranceRight{
+  from{
+    transform: scale(.75);
+    opacity: 0;
+  }
+  to{
+    opacity: 1;
+  }
+}
+
+
+h1{
+    font-size: 56px;
+}
+h1, h2, h3{
+    font-family: 'Jura';
+    margin: 0;
+}
+
+h2, h3{
+    color: #CC0000;
+    font-size: 36px;
+}
+
+h2 a{
+    color: #CC0000;
+    font-family: 'Jura';
+}
+
+p{
+    margin: 0;
 }
 
 footer{

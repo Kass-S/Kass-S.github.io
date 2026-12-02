@@ -4,27 +4,79 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jura:wght@300..700&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="HomeStyles.css">
     <link rel="stylesheet" href="MutiPageStyles.css">
     <script src="HomeScripts.js" defer></script>
 </head>
 <body>
-    <header class="headerStlyes">
-        <nav class="navbarStyles">
+    <header class="navbarStyles">
+        <a href="HomePage.html"><img src="LogoText.png" alt="Umbrella text logo"></a>
+        <nav>
           <ul>
             <li><a href="HomePage.html" class="activePage">Home</a></li>
-            <li><a href="AboutPage.html">About</a></li>
+            <li><a href="AboutPage.html">About Us</a></li>
             <li><a href="MediaPage.html">Media</a></li>
           </ul>
         </nav>
     </header>
 
     <main>
+        <section class="bannerSection ">
+          <div class="bannerText entranceAnimationLeft">
+            <h1>"Preserving the health of the people."</h1>        
+            <p class="bannerTextSmaller">
+              Umbrella Corporation is dedicated to improving the quality of life
+              through our cutting-edge research and innovative treatments. With
+              state-of-the-art facilities across the globe, Umbrella spearheads
+              advancements for the future of medicine. Our business is life itself.
+            </p>
+          </div>
+          <img src="researchersInALab1.png" alt="researchers in a laboratory" id="homeBannerImg" class="entranceAnimationRight">
+        </section>
 
+        <section class="homeInfoSectionsMargins">
+          <section class="homeInfoSections">
+            <h2>Our Medicines</h2>
+            <p>
+              Umbrella's medical products are developed with one goal in mind:
+              better outcomes for patients everywhere. From trusted prescription
+              treatments to life-saving vaccines and cutting-edge gene therapies,
+              see how our products are shaping the future of patient care.
+            </p>
+            <img src="pharmaceuticalsInBottles.jpg" alt="pharmaceuticals in bottles">
+          </section>
+  
+          <section class="homeInfoSections">          
+            <h2>Research & Development</h2>
+            <p>
+              Behind every Umbrella product is a team dedicated to pushing the
+              boundaries of medical science. Our scientists combine expertise with
+              bold thinking, transforming the complex challenges of virology, gene
+              therapy, and over-the-counter-care into solutions that reach everyone.
+            </p>
+            <img src="researcherLookingIntoAMicroscope.png"
+            alt="researcher looking into a microscope">
+          </section>
+        </section>
+
+        <section class="redSection" id="homeLearnMoreSection">
+          <div>
+            <h2>Learn more about Umbrella</h2>
+            <div>
+              <a href="AboutPage.html" class="btnRedSection">Who are we</a>
+              <a href="AboutPage.html#history" class="btnRedSection">What is our story</a>
+            </div>
+          </div>
+          <img src="logoMid.png" alt="Umbrella Corporation logo">
+        </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Kassandra Spacek All rights reserved</p>
+        <p>&copy; 2026 Kassandra Spacek, Umbrella Corp. All rights reserved.</p>
     </footer>    
 </body>
 </html>
