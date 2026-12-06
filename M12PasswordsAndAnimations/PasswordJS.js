@@ -14,7 +14,7 @@ eyeIcon.onclick = function(){
 
 enterBtn.addEventListener('click', function(){
     console.log(password.value);
-    if(password.value.trim() === 'xx'){
+    if(password.value.trim() === 'Computers4EVA1!'){
         window.location.href = "HomePage.html";
     }else if(password.value.trim() === ''){
         password.focus()
