@@ -1,6 +1,6 @@
 body{
-    background-image: url("simple-computer-screen.png");
-    background-color: cornflowerblue;
+    background-image: url("simple-computer-screen-black.png");
+    background-color: black;
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
@@ -23,11 +23,13 @@ main{
     overflow-y: auto;
     scrollbar-gutter: stable;
     scrollbar-width: thin;
-    scrollbar-color: #888 transparent;
+    scrollbar-color: #ffb23e transparent;
 }
 
 h1{
+    font-family: "Courier New", monospace;
     font-size: 40px;
+    color:#33ff66;
 }
 
 #firstAnimationSection{
@@ -38,6 +40,9 @@ h1{
     color:#33ff66;
     padding: 1em;
     height: 210px;
+}
+#firstAnimationSection h2{
+    font-family: "Courier New", monospace;
 }
 #firstAnimationSection p{
     font-size: 18px;
@@ -80,8 +85,10 @@ h1{
     color:#33ff66;
     padding: 1em;
     max-height: 300px;
-    margin-right: 2em;
-    
+    margin-right: 3em;
+}
+#secondAnimationSection h2{
+    font-family: "Courier New", monospace;
 }
 #secondAnimationSection p{
     font-size: 18px;
@@ -89,4 +96,131 @@ h1{
 
 #myCanvas{
     background-color: #14110a;
+}
+
+
+#snakeGameSection{
+    max-height: 500px;
+    margin-top: 4em;
+    display: flex;
+}
+#snakeGameSection .gameInfo{
+    background-color: #14110a;
+    color:#33ff66;
+    padding: 1em;
+}
+#snakeGameSection .gameInfo h2{
+    font-family: "Courier New", monospace;
+}
+#snakeGameSection .gameInfo p{
+    font-size: 18px;
+}
+
+.gameWrapper{
+    position: relative;
+    border: #E3F2FD solid 2px;
+    min-width: 400px;
+    width: 450px;
+    height: 500px;
+    display: flex;
+    overflow: hidden;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 5px;
+    background: #0c0a06;
+    box-shadow: 0 20px 40px rgba(52, 87, 220, 0.2);
+    margin-right: 2em;
+}
+.gameDetails{
+  color: #33ff66;
+  font-weight: 500;
+  font-size: 1.2rem;
+  padding: 20px 27px;
+  display: flex;
+  justify-content: space-between;
+}
+.playBoard{
+  height: 100%;
+  width: 100%;
+  display: grid;
+  background: #000;
+  grid-template: repeat(30, 1fr) / repeat(30, 1fr);
+}
+.playBoard .food{
+  background: #ffb23e;
+}
+.playBoard .head{
+  background: #33ff66;
+}
+.controls{
+  display: none;
+  justify-content: space-between;
+}
+.controls i{
+  padding: 25px 0;
+  text-align: center;
+  font-size: 1.3rem;
+  color: #14110a;
+  width: calc(100% / 4);
+  cursor: pointer;
+  border-right: 1px solid #171B26;
+}
+
+.overlay{
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: rgba(20, 17, 10, 0.88);
+    color: #33ff66;
+    font-family: "Courier New", monospace;
+    text-align: center;
+}
+.overlay.show{
+    display: flex; 
+}
+.overlay.hidden{
+    display: none; 
+}
+.overlay h3{ 
+    font-size: 2rem; 
+    margin: 0; 
+}
+.overlay p{ 
+    margin: 0; 
+    font-size: 1.2rem; 
+}
+.overlay button{
+    margin-top: 8px;
+    padding: 10px 24px;
+    font-family: inherit;
+    font-size: 1rem;
+    color: #14110a;
+    background: #33ff66;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.overlay button:hover{
+    background: #7dffa0; 
+}
+
+@media screen and (max-width: 800px){
+  .gameWrapper{
+    
+  }
+  .gameDetails{
+    font-size: 1rem;
+    padding: 15px 27px;
+  }
+  .controls{
+    display: flex;
+  }
+  .controls i{
+    padding: 15px 0;
+    font-size: 1rem;
+  }
 }
