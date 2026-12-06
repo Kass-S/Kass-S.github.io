@@ -5,10 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
     <link rel="stylesheet" href="HomePageStyles.css">
+    <script src="HomePageJS.js" defer></script>
 </head>
 <body>
     <main>
         <h1>Animations! Animations! Animations!</h1>
+        <section id="firstAnimationSection">
+            <div class="screen1">
+                <div class="bootLogtext" id="bootLogtext"></div>
+            </div>
+            <div>
+                <h2>Animation One: Boot Log</h2>
+                <p>This is a boot log animation. Each line is typed out displaying information that would not be out of place on a terminal screen, showing a log of the boot up information. This animation uses a mixture of CSS and JavaScript to make it work. The blinking of the orange cursor/rectangle is in CSS and the typing of the lines, and the loop is made with JavaScript.</p>
+            </div>
+        </section>
+
+        <section id="secondAnimationSection">
+            <div>
+                <h2>Animation Two: Clock Face</h2>
+                <p>This is a clock face animation. Clocks show up on every computer, though not always in this format. This is a canvas animation that shows a 12-hour analog clock face that displays the current time. The clock face gets rendered first, drawing the colors on the back and the numbers in the correct places first. After the back is rendered, a function takes the current time and then each clock hand is rendered after the proper size and angle is calculated.</p>
+            </div>
+            <canvas
+            id="myCanvas"
+            width="300"
+            height="300"
+            ></canvas>
+        </section>
+
+        <section>
+            
+            <div>
+                <h2>Animation Three: </h2>
+                <p></p>
+            </div>
+        </section>
     </main>    
 </body>
 </html>

@@ -25,3 +25,68 @@ main{
     scrollbar-width: thin;
     scrollbar-color: #888 transparent;
 }
+
+h1{
+    font-size: 40px;
+}
+
+#firstAnimationSection{
+    display: flex;
+}
+#firstAnimationSection div{
+    background-color: #14110a;
+    color:#33ff66;
+    padding: 1em;
+    height: 210px;
+}
+#firstAnimationSection p{
+    font-size: 18px;
+}
+
+.screen1{ 
+    background:#14110a; 
+    color:#33ff66; 
+    padding: 20px; 
+    height: 190px;
+    font: 18px "Courier New", monospace; 
+    overflow: hidden; 
+    min-width: 20em;
+    max-width: 20em;
+    margin-right: 4em;
+}
+.bootLogtext{ 
+    white-space: pre-wrap; 
+}
+.cur{ 
+    display: inline-block; 
+    width: .6em; 
+    height: 1em; 
+    background:#ffb23e;
+    vertical-align: -2px; 
+    animation: blink .5s steps(1) infinite; 
+}
+@keyframes blink { 
+    50% { opacity: 0; 
+    } 
+}
+
+
+#secondAnimationSection{
+    display: flex;
+    margin: 4em 0;
+}
+#secondAnimationSection div{
+    background-color: #14110a;
+    color:#33ff66;
+    padding: 1em;
+    max-height: 300px;
+    margin-right: 2em;
+    
+}
+#secondAnimationSection p{
+    font-size: 18px;
+}
+
+#myCanvas{
+    background-color: #14110a;
+}
